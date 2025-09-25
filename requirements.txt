@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+joblib
+fastapi
+uvicorn
+redis
+fakeredis
+pydantic
+shap
+streamlit
+python-dotenv
